@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { StorageStatus } from "./StorageStatus";
 
 export type Crumb = { label: string; href?: string };
 
@@ -48,11 +49,7 @@ export function Header({ breadcrumb = [] }: { breadcrumb?: Crumb[] }) {
         </nav>
       )}
 
-      {/* Placeholder until there is a data store to report on (milestone 2). */}
-      <div className="ml-auto flex items-center gap-2 text-[13px] text-header-muted">
-        <span className="size-[7px] rounded-full bg-[#8fb3ff]" />
-        Synced
-      </div>
+      <StorageStatus />
 
       <div className="mx-1.5 h-6.5 w-px bg-header-line" />
 

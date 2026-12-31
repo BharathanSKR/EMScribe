@@ -1,10 +1,13 @@
+import { ResetDemoButton } from "./ResetDemoButton";
+
 export function DemoBanner() {
   return (
-    <p
-      role="note"
-      className="border-b border-line bg-tint px-7 py-1.5 text-center text-[13px] font-medium text-link"
+    <aside
+      aria-label="About this demo"
+      className="flex h-11 items-center justify-center gap-2 border-b border-line bg-tint px-7 text-[13px] font-medium text-link"
     >
-      Demo with synthetic data. Not for clinical use.
-    </p>
+      <p>Demo with synthetic data. Not for clinical use.</p>
+      <ResetDemoButton />
+    </aside>
   );
 }
